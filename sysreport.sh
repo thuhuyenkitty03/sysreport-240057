@@ -57,3 +57,4 @@ fi
     echo "--- CAC CONG DANG LANG NGHE ---"
     ss -tuln
 } >> "$OUTPUT_FILE"
+# TODO: Add CPU temperature check
