@@ -48,3 +48,4 @@ if [ "$DISK_USAGE" -gt 80 ]; then
 else
     echo "Ổ đĩa ổn định (${DISK_USAGE}%)"
 fi
+# Loi co y de revert
