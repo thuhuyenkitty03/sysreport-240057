@@ -1,7 +1,5 @@
 # Sysreport
-
-Công cụ dòng lệnh chuyên nghiệp thu thập thông tin hệ thống Linux (Bản trên main).
-
+Công cụ dòng lệnh chuyên nghiệp thu thập thông tin hệ thống và mạng Linux (Bản trên feature).
 ## Cài đặt
 chmod +x sysreport.sh
 
